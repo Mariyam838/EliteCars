@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE ELITE CARS | Luxury Multi-Brand Dealership – UAE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo" onclick="showPage('home')">THE <span>ELITE</span> CARS</div>
+  <div class="nav-center">
+    <span class="nav-link active" id="nl-home" onclick="showPage('home')">Home</span>
+    <span class="nav-link" id="nl-stock" onclick="showPage('stock')">Current Stock</span>
+    <span class="nav-link" id="nl-service" onclick="showPage('service')">Service Centre</span>
+    <span class="nav-link" id="nl-finance" onclick="showPage('finance')">Financial Services</span>
+    <span class="nav-link" id="nl-about" onclick="showPage('about')">About Us</span>
+    <span class="nav-link" id="nl-contact" onclick="showPage('contact')">Contact</span>
+  </div>
+  <div class="nav-right">
+    <span class="nav-call">📞 800-ELITE-CARS</span>
+    <button class="nav-cta" onclick="showPage('stock')">EXPLORE STOCK</button>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track" id="ticker">
+    <span class="ticker-item"><strong>ASTON MARTIN</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>BENTLEY</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>FERRARI</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>LAMBORGHINI</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>ROLLS-ROYCE</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>PORSCHE</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>MERCEDES-BENZ</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>MASERATI</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>LAND ROVER</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>BMW</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>ZENVO</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>JETOUR</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>ASTON MARTIN</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>BENTLEY</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>FERRARI</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>LAMBORGHINI</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>ROLLS-ROYCE</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>PORSCHE</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>MERCEDES-BENZ</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>MASERATI</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>LAND ROVER</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>BMW</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>ZENVO</strong><span class="ticker-dot"></span></span>
+    <span class="ticker-item"><strong>JETOUR</strong><span class="ticker-dot"></span></span>
+  </div>
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu" style="display:none;position:fixed;top:68px;left:0;right:0;z-index:498;background:var(--white);border-bottom:2px solid var(--gold);padding:18px 24px;box-shadow:0 8px 32px var(--shadow2)">
+  <div style="display:flex;flex-direction:column">
+    <a style="padding:13px 0;border-bottom:1px solid var(--border);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--ink);cursor:pointer" onclick="showPage('home');toggleMenu()">Home</a>
+    <a style="padding:13px 0;border-bottom:1px solid var(--border);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--ink);cursor:pointer" onclick="showPage('stock');toggleMenu()">Current Stock</a>
+    <a style="padding:13px 0;border-bottom:1px solid var(--border);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--ink);cursor:pointer" onclick="showPage('service');toggleMenu()">Service Centre</a>
+    <a style="padding:13px 0;border-bottom:1px solid var(--border);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--ink);cursor:pointer" onclick="showPage('finance');toggleMenu()">Financial Services</a>
+    <a style="padding:13px 0;border-bottom:1px solid var(--border);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--ink);cursor:pointer" onclick="showPage('about');toggleMenu()">About Us</a>
+    <a style="padding:13px 0;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--ink);cursor:pointer" onclick="showPage('contact');toggleMenu()">Contact</a>
+  </div>
+</div>
+
+<!-- ════════════════════════════
+     HOME PAGE
+════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600&q=85" alt="Luxury car" loading="eager">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="eyebrow hero-eyebrow light" style="color:rgba(255,255,255,.65)"><span style="display:inline-block;width:24px;height:1px;background:rgba(255,255,255,.4);margin-right:10px"></span>UAE's Premier Luxury Dealership</div>
+      <h1 class="hero-h1">Explore<br>Our Finest<br><em>Selection.</em></h1>
+      <p class="hero-body">The Elite Cars is a premier multi-brand dealership specializing in luxury automotive marques — offering an exceptional, seamless automotive experience across the UAE.</p>
+      <div class="hero-actions">
+        <button class="btn btn-gold" onclick="showPage('stock')">BROWSE COLLECTION</button>
+        <button class="btn btn-outline-white" onclick="showPage('about')">WHAT WE DO</button>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">SCROLL TO EXPLORE</div>
+  </section>
+
+  <!-- SEARCH BAR -->
+  <div class="search-bar">
+    <div class="container">
+      <div class="search-inner">
+        <div class="s-field"><div class="s-label">Select Make</div>
+          <select class="s-select">
+            <option>All Makes</option><option>Aston Martin</option><option>Bentley</option>
+            <option>BMW</option><option>Ferrari</option><option>Lamborghini</option>
+            <option>Land Rover</option><option>Maserati</option><option>Mercedes-Benz</option>
+            <option>Porsche</option><option>Rolls-Royce</option><option>Zenvo</option><option>Jetour</option>
+          </select>
+        </div>
+        <div class="s-field"><div class="s-label">Select Model</div><select class="s-select"><option>All Models</option></select></div>
+        <div class="s-field"><div class="s-label">Condition</div>
+          <select class="s-select"><option>All</option><option>Brand New</option><option>Elite Approved</option></select>
+        </div>
+        <button class="search-go" onclick="showPage('stock')">FIND MY CAR →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BRANDS STRIP -->
+  <div class="brands-strip">
+    <div class="container">
+      <div class="eyebrow" style="margin-bottom:28px">Brands Housed By Elite</div>
+      <div class="brands-row">
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Ferrari-Logo.svg/120px-Ferrari-Logo.svg.png" alt="Ferrari" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Ferrari</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Lamborghini-Logo.svg/120px-Lamborghini-Logo.svg.png" alt="Lamborghini" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Lamborghini</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Rolls_Royce_motor_cars_logo.svg/120px-Rolls_Royce_motor_cars_logo.svg.png" alt="Rolls-Royce" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Rolls-Royce</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Bentley_logo.svg/120px-Bentley_logo.svg.png" alt="Bentley" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Bentley</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Porsche_logo.svg/80px-Porsche_logo.svg.png" alt="Porsche" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Porsche</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Aston_Martin_logo.svg/120px-Aston_Martin_logo.svg.png" alt="Aston Martin" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Aston Martin</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Logo.svg/80px-Mercedes-Logo.svg.png" alt="Mercedes" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Mercedes-Benz</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/80px-BMW.svg.png" alt="BMW" onerror="this.style.display='none'">
+          <div class="brand-chip-name">BMW</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Maserati_logo.svg/120px-Maserati_logo.svg.png" alt="Maserati" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Maserati</div>
+        </div>
+        <div class="brand-chip" onclick="showPage('stock')">
+          <img class="brand-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Land_Rover_logo.svg/120px-Land_Rover_logo.svg.png" alt="Land Rover" onerror="this.style.display='none'">
+          <div class="brand-chip-name">Land Rover</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED CARS -->
+  <section class="section" style="background:var(--snow)">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-header-row">
+          <div>
+            <div class="eyebrow" style="margin-bottom:12px">Featured Vehicles</div>
+            <div class="section-title">Our Finest<br><strong>Current Stock</strong></div>
+          </div>
+          <button class="btn-text" onclick="showPage('stock')">VIEW ALL <span style="transition:transform .2s;display:inline-block">→</span></button>
+        </div>
+      </div>
+      <div class="cars-grid">
+        <div class="car-card" onclick="openOrderModal('Ferrari 488 Pista','AED 1,150,000','https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=400&q=80','720 bhp · 3.9L V8 · Rosso Corsa')">
+          <div class="car-thumb"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&q=80" alt="Ferrari 488 Pista" loading="lazy"><div class="car-badge-tag">Brand New</div></div>
+          <div class="car-body"><div class="car-make">Ferrari</div><div class="car-model">488 Pista</div><div class="car-specs">720 bhp · 3.9L V8 Twin-Turbo · 0–100 in 2.85s<br>Rosso Corsa · Carbon Package</div><div class="car-footer"><div class="car-price">AED 1,150,000</div><span class="car-link">Enquire →</span></div></div>
+        </div>
+        <div class="car-card" onclick="openOrderModal('Lamborghini Urus S','AED 960,000','https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=400&q=80','650 bhp · 4.0L V8 · Verde Mantis')">
+          <div class="car-thumb"><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&q=80" alt="Lamborghini Urus" loading="lazy"><div class="car-badge-tag">Brand New</div></div>
+          <div class="car-body"><div class="car-make">Lamborghini</div><div class="car-model">Urus S</div><div class="car-specs">650 bhp · 4.0L V8 · 0–100 in 3.5s<br>Verde Mantis · Panoramic Roof</div><div class="car-footer"><div class="car-price">AED 960,000</div><span class="car-link">Enquire →</span></div></div>
+        </div>
+        <div class="car-card" onclick="openOrderModal('Rolls-Royce Ghost','AED 2,100,000','https://images.unsplash.com/photo-1563720223185-11003d516935?w=400&q=80','563 bhp · V12 · Arctic White')">
+          <div class="car-thumb"><img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=600&q=80" alt="Rolls-Royce Ghost" loading="lazy"><div class="car-badge-tag approved">Elite Approved</div></div>
+          <div class="car-body"><div class="car-make">Rolls-Royce</div><div class="car-model">Ghost</div><div class="car-specs">563 bhp · 6.75L V12 · 0–100 in 4.8s<br>Arctic White · Starlight Headliner</div><div class="car-footer"><div class="car-price">AED 2,100,000</div><span class="car-link">Enquire →</span></div></div>
+        </div>
+        <div class="car-card" onclick="openOrderModal('Bentley Continental GT','AED 1,350,000','https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&q=80','542 bhp · W12 · Midnight Emerald')">
+          <div class="car-thumb"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=80" alt="Bentley Continental GT" loading="lazy"><div class="car-badge-tag">Brand New</div></div>
+          <div class="car-body"><div class="car-make">Bentley</div><div class="car-model">Continental GT</div><div class="car-specs">542 bhp · 6.0L W12 · 0–100 in 3.7s<br>Midnight Emerald · Naim Audio</div><div class="car-footer"><div class="car-price">AED 1,350,000</div><span class="car-link">Enquire →</span></div></div>
+        </div>
+        <div class="car-card" onclick="openOrderModal('Porsche 911 Turbo S','AED 780,000','https://images.unsplash.com/photo-1555215695-3004980ad54e?w=400&q=80','650 bhp · Flat-6 · GT Silver')">
+          <div class="car-thumb"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=80" alt="Porsche 911 Turbo S" loading="lazy"><div class="car-badge-tag">Brand New</div></div>
+          <div class="car-body"><div class="car-make">Porsche</div><div class="car-model">911 Turbo S</div><div class="car-specs">650 bhp · 3.8L Flat-6 · 0–100 in 2.7s<br>GT Silver Metallic · Sport Chrono</div><div class="car-footer"><div class="car-price">AED 780,000</div><span class="car-link">Enquire →</span></div></div>
+        </div>
+        <div class="car-card" onclick="openOrderModal('Aston Martin DB12','AED 1,050,000','https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=400&q=80','671 bhp · V8 · Onyx Black')">
+          <div class="car-thumb"><img src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=600&q=80" alt="Aston Martin DB12" loading="lazy"><div class="car-badge-tag">Brand New</div></div>
+          <div class="car-body"><div class="car-make">Aston Martin</div><div class="car-model">DB12</div><div class="car-specs">671 bhp · 4.0L V8 Twin-Turbo · 0–100 in 3.5s<br>Onyx Black · Carbon Wing Mirrors</div><div class="car-footer"><div class="car-price">AED 1,050,000</div><span class="car-link">Enquire →</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat-cell"><div class="stat-n">17<sup style="font-size:26px">+</sup></div><div class="stat-l">Luxury Marques</div></div>
+    <div class="stat-cell"><div class="stat-n">340<sup style="font-size:26px">+</sup></div><div class="stat-l">Vehicles Delivered</div></div>
+    <div class="stat-cell"><div class="stat-n">2</div><div class="stat-l">Dubai Showrooms</div></div>
+    <div class="stat-cell"><div class="stat-n">100<sup style="font-size:26px">%</sup></div><div class="stat-l">Client Satisfaction</div></div>
+  </div>
+
+  <!-- ELITE APPROVED SPLIT -->
+  <section style="background:var(--white)">
+    <div class="img-split">
+      <div class="img-pane">
+        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80" alt="Elite Approved">
+        <div class="img-pane-overlay" style="background:linear-gradient(90deg,transparent 60%,var(--white) 100%)"></div>
+      </div>
+      <div class="text-pane">
+        <div class="split-eyebrow">Elite Approved Pre-Owned</div>
+        <div class="split-title">72-Point Certified <strong>Pre-Owned</strong> Vehicles</div>
+        <div class="split-text">Every Elite Approved vehicle undergoes a rigorous 72-point inspection by our factory-trained technicians. Full service history, transparent pricing, and complete peace of mind — guaranteed.</div>
+        <div class="split-actions">
+          <button class="btn btn-dark" onclick="showPage('stock')">VIEW APPROVED STOCK</button>
+          <button class="btn btn-outline" onclick="showPage('finance')">VALUE YOUR VEHICLE</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE HIGHLIGHTS -->
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-header-row">
+          <div>
+            <div class="eyebrow" style="margin-bottom:12px">World-Class Care</div>
+            <div class="section-title">Service<br><strong>Centre</strong></div>
+          </div>
+          <button class="btn-text" onclick="showPage('service')">BOOK NOW →</button>
+        </div>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card" onclick="showPage('service')">
+          <img class="svc-img" src="https://images.unsplash.com/photo-1632823469850-2f77dd9c7f93?w=400&q=75" alt="Repair">
+          <div class="svc-name">Repair & Maintenance</div><div class="svc-desc">Factory-certified scheduled and unscheduled servicing for all marques</div>
+        </div>
+        <div class="svc-card" onclick="showPage('service')">
+          <img class="svc-img" src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=400&q=75" alt="Body Shop">
+          <div class="svc-name">Body Shop</div><div class="svc-desc">Expert accident repair, panel refinishing, and paint correction</div>
+        </div>
+        <div class="svc-card" onclick="showPage('service')">
+          <img class="svc-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=75" alt="Detailing">
+          <div class="svc-name">Detailing</div><div class="svc-desc">Concours-grade interior and exterior detailing and ceramic protection</div>
+        </div>
+        <div class="svc-card" onclick="showPage('service')">
+          <img class="svc-img" src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=400&q=75" alt="Warranty">
+          <div class="svc-name">Warranty Services</div><div class="svc-desc">Authorised warranty repairs across all luxury marques we represent</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO SPLIT -->
+  <section style="background:var(--snow)">
+    <div class="img-split reverse">
+      <div class="text-pane linen">
+        <div class="split-eyebrow">At The Elite Cars</div>
+        <div class="split-title">What We Do <strong>Differently</strong></div>
+        <div class="split-text">We don't merely sell cars — we craft complete automotive experiences. From the first enquiry through white-glove delivery to lifetime aftersales support, every touchpoint is considered.</div>
+        <div class="split-text">With two landmark Dubai showrooms, a world-class service centre, and exclusive brand partnerships, we are the UAE's definitive luxury automotive destination.</div>
+        <div class="split-actions">
+          <button class="btn btn-dark" onclick="showPage('about')">DISCOVER OUR STORY</button>
+        </div>
+      </div>
+      <div class="img-pane">
+        <img src="https://images.unsplash.com/photo-1567818735868-e71b99932e29?w=900&q=80" alt="Luxury showroom">
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" style="background:var(--white)">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" style="margin-bottom:12px">Client Testimonials</div>
+        <div class="section-title">What Our Clients <strong>Say</strong></div>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">"The most seamless luxury car purchase I've ever experienced. The team handled every single detail flawlessly."</div><div class="testi-author">Khalid Al Mansoori · Dubai</div></div>
+        <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">"My Bentley Continental was delivered to my door in perfect condition. Exceptional service from start to finish."</div><div class="testi-author">Sarah Thompson · Abu Dhabi</div></div>
+        <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">"Elite Approved pre-owned gave me complete confidence in my Ferrari purchase. Worth absolutely every dirham."</div><div class="testi-author">Ahmed Hassan · Sharjah</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="section-sm" style="background:var(--cream);padding-top:56px;padding-bottom:56px">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:36px">
+        <div class="eyebrow" style="margin-bottom:12px">Strategic Partners</div>
+        <div class="section-title" style="font-size:38px">Our Brand <strong>Partners</strong></div>
+      </div>
+      <div class="partners-grid">
+        <div class="partner-card"><div class="partner-type">Exclusive Partner</div><div class="partner-name">Zenvo Automotive</div><div class="partner-desc">Danish hypercar manufacturer. UAE exclusivity through The Elite Cars.</div></div>
+        <div class="partner-card"><div class="partner-type">Official Distributor</div><div class="partner-name">Jetour UAE</div><div class="partner-desc">Elite Group Holding's exclusive Jetour partnership across the UAE.</div></div>
+        <div class="partner-card"><div class="partner-type">Exclusive Partner</div><div class="partner-name">Soueast UAE</div><div class="partner-desc">Premium Asian automotive brand with exclusive UAE distribution.</div></div>
+        <div class="partner-card"><div class="partner-type">Leasing Partner</div><div class="partner-name">ART Elite Rental</div><div class="partner-desc">Flexible luxury vehicle leasing for individuals and corporates.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <div class="cta-band-bg"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1400&q=75" alt="Dubai"></div>
+    <div class="cta-band-overlay"></div>
+    <div class="cta-band-content">
+      <div class="container">
+        <div class="cta-band-title">Ready to Find<br><em>Your Dream Car?</em></div>
+        <p>Visit one of our two iconic Dubai showrooms or reach out to your personal Elite advisor today.</p>
+        <div class="cta-band-actions">
+          <button class="btn btn-gold" onclick="showPage('stock')">BROWSE COLLECTION</button>
+          <button class="btn btn-outline-white" onclick="showPage('contact')">CONTACT US</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /home -->
+
+<!-- ════════════════════════════
+     STOCK PAGE
+════════════════════════════ -->
+<div class="page" id="page-stock">
+  <div class="dark-hero">
+    <div class="dark-hero-bg"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1400&q=70" alt="Stock"></div>
+    <div class="dark-hero-overlay"></div>
+    <div class="dark-hero-content">
+      <div class="container">
+        <div class="eyebrow" style="color:var(--gold3);margin-bottom:12px"><span style="display:inline-block;width:24px;height:1px;background:var(--gold3);margin-right:10px"></span>Available Now</div>
+        <div class="page-h1">Current <strong>Stock</strong></div>
+        <p style="color:rgba(255,255,255,.45);font-size:13px;margin-top:8px;font-weight:300">17+ marques · Brand New & Elite Approved Pre-Owned · Dubai, UAE</p>
+      </div>
+    </div>
+  </div>
+  <div class="filter-bar">
+    <div class="container">
+      <div class="filter-inner">
+        <button class="filter-btn active" onclick="setFilter(this,'all')">ALL VEHICLES</button>
+        <button class="filter-btn" onclick="setFilter(this,'new')">BRAND NEW</button>
+        <button class="filter-btn fa" onclick="setFilter(this,'approved')">ELITE APPROVED</button>
+        <button class="filter-btn" onclick="setFilter(this,'suv')">SUVs</button>
+        <button class="filter-btn" onclick="setFilter(this,'sports')">SPORTS CARS</button>
+        <button class="filter-btn" onclick="setFilter(this,'saloon')">SALOONS</button>
+        <button class="filter-btn" onclick="setFilter(this,'open')">OPEN TOP</button>
+      </div>
+    </div>
+  </div>
+  <section class="section" style="padding-top:48px">
+    <div class="container">
+      <p style="font-size:12px;color:var(--stone);margin-bottom:20px" id="stock-count">Showing 9 vehicles</p>
+      <div class="stock-grid" id="stock-grid"></div>
+      <div style="text-align:center;margin-top:48px"><button class="btn btn-outline">LOAD MORE VEHICLES</button></div>
+    </div>
+  </section>
+  <div class="cta-band" style="padding:56px 0">
+    <div class="cta-band-bg"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1200&q=60" alt="Ferrari"></div>
+    <div class="cta-band-overlay"></div>
+    <div class="cta-band-content">
+      <div class="container">
+        <div class="cta-band-title" style="font-size:38px;margin-bottom:12px">Can't find what you're looking for?</div>
+        <p>Our global sourcing team can locate any vehicle. Tell us your exact specification.</p>
+        <div class="cta-band-actions" style="margin-top:22px"><button class="btn btn-gold" onclick="showPage('contact')">SPEAK TO AN ADVISOR</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════
+     SERVICE PAGE
+════════════════════════════ -->
+<div class="page" id="page-service">
+  <div class="dark-hero">
+    <div class="dark-hero-bg"><img src="https://images.unsplash.com/photo-1632823469850-2f77dd9c7f93?w=1400&q=70" alt="Service"></div>
+    <div class="dark-hero-overlay"></div>
+    <div class="dark-hero-content">
+      <div class="container">
+        <div class="eyebrow" style="color:var(--gold3);margin-bottom:12px"><span style="display:inline-block;width:24px;height:1px;background:var(--gold3);margin-right:10px"></span>World-Class Care</div>
+        <div class="page-h1">Service <strong>Centre</strong></div>
+        <p style="color:rgba(255,255,255,.45);font-size:13px;margin-top:8px">Factory-certified technicians · All luxury marques welcome · Dubai, UAE</p>
+      </div>
+    </div>
+  </div>
+  <section class="section" style="background:var(--white)">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" style="margin-bottom:12px">Our Services</div>
+        <div class="section-title">Everything Your <strong>Vehicle Needs</strong></div>
+      </div>
+      <div class="svc-full-grid">
+        <div class="svc-full-card"><img class="svc-full-img" src="https://images.unsplash.com/photo-1632823469850-2f77dd9c7f93?w=600&q=75" alt="Repair"><div class="svc-full-body"><div class="svc-full-num">01</div><div><div class="svc-full-name">Repair & Maintenance</div><div class="svc-full-desc">Comprehensive scheduled and unscheduled servicing using genuine manufacturer parts only.</div></div></div></div>
+        <div class="svc-full-card"><img class="svc-full-img" src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=600&q=75" alt="Body Shop"><div class="svc-full-body"><div class="svc-full-num">02</div><div><div class="svc-full-name">Body Shop</div><div class="svc-full-desc">Expert accident repair, panel beating, and spray painting matched to your vehicle's original finish.</div></div></div></div>
+        <div class="svc-full-card"><img class="svc-full-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=75" alt="Detailing"><div class="svc-full-body"><div class="svc-full-num">03</div><div><div class="svc-full-name">Detailing</div><div class="svc-full-desc">Concours-grade detailing, ceramic coating, and paint protection film application.</div></div></div></div>
+        <div class="svc-full-card"><img class="svc-full-img" src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=600&q=75" alt="Tinting"><div class="svc-full-body"><div class="svc-full-num">04</div><div><div class="svc-full-name">Window Tinting</div><div class="svc-full-desc">Premium nano-ceramic films for superior heat rejection. UAE-regulation compliant.</div></div></div></div>
+        <div class="svc-full-card"><img class="svc-full-img" src="https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=600&q=75" alt="Health Check"><div class="svc-full-body"><div class="svc-full-num">05</div><div><div class="svc-full-name">Full Health Check-Up</div><div class="svc-full-desc">Our 72-point comprehensive inspection covers mechanical, electrical, and cosmetic aspects.</div></div></div></div>
+        <div class="svc-full-card"><img class="svc-full-img" src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=600&q=75" alt="Bespoke"><div class="svc-full-body"><div class="svc-full-num">06</div><div><div class="svc-full-name">Bespoke Services</div><div class="svc-full-desc">Custom modifications, aftermarket upgrades, and bespoke interior personalisation.</div></div></div></div>
+        <div class="svc-full-card"><img class="svc-full-img" src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&q=75" alt="Warranty"><div class="svc-full-body"><div class="svc-full-num">07</div><div><div class="svc-full-name">Warranty Services</div><div class="svc-full-desc">Authorised warranty repairs across all marques. Full manufacturer warranty integrity maintained.</div></div></div></div>
+        <div class="svc-full-card"><img class="svc-full-img" src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&q=75" alt="Roadside"><div class="svc-full-body"><div class="svc-full-num">08</div><div><div class="svc-full-name">Roadside Assistance</div><div class="svc-full-desc">24/7 emergency roadside assistance throughout the UAE. One call and we're on the way.</div></div></div></div>
+      </div>
+      <div class="divider" style="margin-bottom:60px"></div>
+      <div class="booking-form">
+        <div class="form-title">Book a Service Appointment</div>
+        <div class="form-sub">Complete the form and our service team will confirm your appointment within 2 hours.</div>
+        <div class="fg">
+          <div class="f-group"><label class="f-label">First Name</label><input class="f-input" placeholder="First name"></div>
+          <div class="f-group"><label class="f-label">Last Name</label><input class="f-input" placeholder="Last name"></div>
+          <div class="f-group"><label class="f-label">Phone</label><input class="f-input" type="tel" placeholder="+971 50 000 0000"></div>
+          <div class="f-group"><label class="f-label">Email</label><input class="f-input" type="email" placeholder="your@email.com"></div>
+          <div class="f-group"><label class="f-label">Vehicle Make</label><select class="f-select"><option>Select Make</option><option>Ferrari</option><option>Lamborghini</option><option>Rolls-Royce</option><option>Bentley</option><option>Porsche</option><option>Mercedes-Benz</option><option>BMW</option><option>Other</option></select></div>
+          <div class="f-group"><label class="f-label">Model & Year</label><input class="f-input" placeholder="e.g. 488 Pista 2022"></div>
+          <div class="f-group"><label class="f-label">Service Required</label><select class="f-select"><option>Select Service</option><option>Repair & Maintenance</option><option>Body Shop</option><option>Detailing</option><option>Window Tinting</option><option>Full Health Check-Up</option><option>Bespoke Services</option><option>Warranty Service</option><option>Roadside Assistance</option></select></div>
+          <div class="f-group"><label class="f-label">Preferred Date</label><input class="f-input" type="date"></div>
+        </div>
+        <div class="fg one" style="margin-bottom:20px"><div class="f-group"><label class="f-label">Additional Notes</label><textarea class="f-textarea" placeholder="Any specific concerns or requests..."></textarea></div></div>
+        <div class="form-actions">
+          <button class="btn btn-gold" onclick="showConfirm()">BOOK APPOINTMENT</button>
+          <button class="btn btn-outline">📞 CALL DIRECTLY</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════════════════
+     FINANCE PAGE
+════════════════════════════ -->
+<div class="page" id="page-finance">
+  <div class="dark-hero">
+    <div class="dark-hero-bg"><img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=1400&q=70" alt="Finance"></div>
+    <div class="dark-hero-overlay"></div>
+    <div class="dark-hero-content">
+      <div class="container">
+        <div class="eyebrow" style="color:var(--gold3);margin-bottom:12px"><span style="display:inline-block;width:24px;height:1px;background:var(--gold3);margin-right:10px"></span>Tailored Solutions</div>
+        <div class="page-h1">Elite Financial <strong>Services</strong></div>
+        <p style="color:rgba(255,255,255,.45);font-size:13px;margin-top:8px">Competitive rates · Flexible terms · UAE's leading bank partners</p>
+      </div>
+    </div>
+  </div>
+  <section class="section" style="background:var(--snow)">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" style="margin-bottom:12px">Finance Options</div>
+        <div class="section-title">Funding Your <strong>Dream Vehicle</strong></div>
+      </div>
+      <div class="finance-cards">
+        <div class="fin-card"><div class="fin-card-img"><img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=500&q=75" alt="Finance"></div><div class="fin-card-body"><div class="fin-title">Vehicle Finance</div><div class="fin-text">Tailored loan structures with competitive rates from the UAE's leading banks. Approvals within 24 hours.</div><div class="fin-tag">FROM 1.99% PA</div></div></div>
+        <div class="fin-card"><div class="fin-card-img"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=500&q=75" alt="Insurance"></div><div class="fin-card-body"><div class="fin-title">Comprehensive Insurance</div><div class="fin-text">Best-in-class coverage sourced from multiple UAE insurers and compared transparently for you.</div><div class="fin-tag">ALL-RISK COVERAGE</div></div></div>
+        <div class="fin-card"><div class="fin-card-img"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&q=75" alt="Lease"></div><div class="fin-card-body"><div class="fin-title">Operating Lease</div><div class="fin-text">Drive a new luxury vehicle with manageable monthly payments. Flexible terms 12–60 months via ART Elite.</div><div class="fin-tag">FROM AED 3,500/MO</div></div></div>
+        <div class="fin-card"><div class="fin-card-img"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=500&q=75" alt="Financial Lease"></div><div class="fin-card-body"><div class="fin-title">Financial Lease</div><div class="fin-text">Own your vehicle at the end of the term with a financial lease structure offering tax and cashflow advantages.</div><div class="fin-tag">BESPOKE TERMS</div></div></div>
+        <div class="fin-card"><div class="fin-card-img"><img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&q=75" alt="Valuation"></div><div class="fin-card-body"><div class="fin-title">Vehicle Valuation</div><div class="fin-text">Instant transparent market valuation for your current vehicle. Trade-in or sell outright — no obligation.</div><div class="fin-tag">FREE & INSTANT</div></div></div>
+        <div class="fin-card"><div class="fin-card-img"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=500&q=75" alt="Corporate"></div><div class="fin-card-body"><div class="fin-title">Corporate Fleet</div><div class="fin-text">Bespoke fleet solutions for businesses requiring multiple luxury vehicles. Dedicated account management.</div><div class="fin-tag">FLEET PRICING</div></div></div>
+      </div>
+      <div class="divider" style="margin-bottom:60px"></div>
+      <div class="booking-form">
+        <div class="form-title">Finance Enquiry</div>
+        <div class="form-sub">Our financial advisors will contact you within 24 hours with a personalised proposal.</div>
+        <div class="fg">
+          <div class="f-group"><label class="f-label">Full Name</label><input class="f-input" placeholder="Your full name"></div>
+          <div class="f-group"><label class="f-label">Phone Number</label><input class="f-input" type="tel" placeholder="+971 50 000 0000"></div>
+          <div class="f-group"><label class="f-label">Email Address</label><input class="f-input" type="email" placeholder="your@email.com"></div>
+          <div class="f-group"><label class="f-label">Vehicle of Interest</label><input class="f-input" placeholder="e.g. Ferrari 488 Pista"></div>
+          <div class="f-group"><label class="f-label">Finance Type</label><select class="f-select"><option>Vehicle Finance</option><option>Operating Lease</option><option>Financial Lease</option><option>Insurance</option><option>Vehicle Valuation</option><option>Corporate Fleet</option></select></div>
+          <div class="f-group"><label class="f-label">Approximate Budget</label><select class="f-select"><option>AED 500K – 1M</option><option>AED 1M – 2M</option><option>AED 2M – 5M</option><option>AED 5M+</option></select></div>
+        </div>
+        <div class="form-actions"><button class="btn btn-gold" onclick="showConfirm()">SUBMIT ENQUIRY</button><button class="btn btn-outline">VALUE MY VEHICLE</button></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════════════════
+     ABOUT PAGE
+════════════════════════════ -->
+<div class="page" id="page-about">
+  <div class="about-hero-img">
+    <img src="https://images.unsplash.com/photo-1567818735868-e71b99932e29?w=1600&q=80" alt="Elite Cars Showroom">
+    <div class="about-hero-img-overlay"></div>
+    <div class="about-hero-text">
+      <div class="eyebrow" style="color:rgba(255,255,255,.6);margin-bottom:16px"><span style="display:inline-block;width:24px;height:1px;background:rgba(255,255,255,.4);margin-right:10px"></span>Elite Group Holding</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:clamp(48px,6vw,86px);font-weight:300;line-height:.9;color:var(--white)">What We Do<br>at <em style="font-style:italic;color:var(--gold3)">The Elite Cars</em></div>
+    </div>
+  </div>
+  <div class="milestones">
+    <div class="ms-cell"><div class="ms-n">17<sup style="font-size:22px">+</sup></div><div class="ms-l">Luxury Marques</div></div>
+    <div class="ms-cell"><div class="ms-n">340<sup style="font-size:22px">+</sup></div><div class="ms-l">Vehicles Delivered</div></div>
+    <div class="ms-cell"><div class="ms-n">2</div><div class="ms-l">Dubai Showrooms</div></div>
+    <div class="ms-cell"><div class="ms-n">15<sup style="font-size:22px">+</sup></div><div class="ms-l">Years of Excellence</div></div>
+  </div>
+  <section style="background:var(--white)">
+    <div class="img-split">
+      <div class="img-pane"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80" alt="Bentley"></div>
+      <div class="text-pane">
+        <div class="split-eyebrow">Our Story</div>
+        <div class="split-title">Built on a Love for the <strong>Extraordinary</strong></div>
+        <div class="split-text">The Elite Cars, a subsidiary of Elite Group Holding, is a premier multi-brand dealership specializing in luxury automotive marques. With headquarters in Dubai, we extend strategically across the region ensuring accessibility for valued clients.</div>
+        <div class="split-text">We don't merely sell cars — we craft complete automotive experiences. From the first enquiry through white-glove delivery to lifetime aftersales support, every touchpoint is considered, refined, and delivered with precision.</div>
+        <div class="split-actions"><button class="btn btn-dark" onclick="showPage('stock')">EXPLORE COLLECTION</button></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow" style="margin-bottom:12px">Our Foundations</div>
+        <div class="section-title">The Four <strong>Pillars of Elite</strong></div>
+      </div>
+      <div class="pillars">
+        <div class="pillar"><div class="pillar-n">01</div><div class="pillar-title">Uncompromising Curation</div><div class="pillar-text">Every vehicle is hand-selected and subjected to a rigorous 72-point quality inspection before being offered to clients.</div></div>
+        <div class="pillar"><div class="pillar-n">02</div><div class="pillar-title">White-Glove Delivery</div><div class="pillar-text">From specification through finance, registration, insurance, and home delivery — we handle every last detail on your behalf.</div></div>
+        <div class="pillar"><div class="pillar-n">03</div><div class="pillar-title">Lifetime Relationship</div><div class="pillar-text">Your dedicated Elite advisor stays with you long after purchase day, available for service bookings, valuations, and future acquisitions.</div></div>
+        <div class="pillar"><div class="pillar-n">04</div><div class="pillar-title">Global Sourcing</div><div class="pillar-text">Access rare factory specifications, bespoke configurations, and limited-edition models sourced from our global network across 30+ countries.</div></div>
+      </div>
+    </div>
+  </section>
+  <section style="background:var(--white)">
+    <div class="img-split reverse">
+      <div class="text-pane linen">
+        <div class="split-eyebrow">Our Showrooms</div>
+        <div class="split-title">Two Iconic Dubai <strong>Locations</strong></div>
+        <div class="split-text" style="margin-bottom:4px"><strong style="color:var(--ink);font-size:14px">Sheikh Zayed Road</strong><br>723 Sheikh Zayed Road, P.O. Box 393316, Dubai</div>
+        <div class="split-text"><strong style="color:var(--ink);font-size:14px">Al Quoz</strong><br>4th Street, Al Quoz 3, P.O. Box 393316, Dubai</div>
+        <div class="split-text">📞 800-ELITE-CARS (35483-2277)<br>🕐 Mon–Sat 9AM–9PM · Sun 10AM–7PM</div>
+        <div class="split-actions"><button class="btn btn-dark" onclick="showPage('contact')">VISIT A SHOWROOM</button></div>
+      </div>
+      <div class="img-pane"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=900&q=80" alt="Dubai"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ════════════════════════════
+     CONTACT PAGE
+════════════════════════════ -->
+<div class="page" id="page-contact">
+  <div class="dark-hero">
+    <div class="dark-hero-bg"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1400&q=70" alt="Dubai"></div>
+    <div class="dark-hero-overlay"></div>
+    <div class="dark-hero-content">
+      <div class="container">
+        <div class="eyebrow" style="color:var(--gold3);margin-bottom:12px"><span style="display:inline-block;width:24px;height:1px;background:var(--gold3);margin-right:10px"></span>Get In Touch</div>
+        <div class="page-h1">Contact <strong>Us</strong></div>
+        <p style="color:rgba(255,255,255,.45);font-size:13px;margin-top:8px">Our team typically responds within 2 hours · 📞 800-ELITE-CARS</p>
+      </div>
+    </div>
+  </div>
+  <section class="section" style="padding-top:56px;background:var(--snow)">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <img class="contact-map-img" src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=70" alt="Dubai map">
+          <div style="padding:32px 36px">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:300;margin-bottom:24px">Our Showrooms</div>
+            <div class="showroom-item">
+              <div class="showroom-tag">Showroom 01</div>
+              <div class="showroom-name">Sheikh Zayed Road</div>
+              <div class="showroom-addr">723 Sheikh Zayed Road, P.O. Box 393316<br>Dubai, United Arab Emirates<br><br>📞 800-ELITE-CARS (35483-2277)<br>🕐 Mon–Sat: 9AM–9PM · Sun: 10AM–7PM</div>
+            </div>
+            <div class="showroom-item">
+              <div class="showroom-tag">Showroom 02</div>
+              <div class="showroom-name">Al Quoz</div>
+              <div class="showroom-addr">4th Street, Al Quoz 3, P.O. Box 393316<br>Dubai, United Arab Emirates<br><br>📞 800-ELITE-CARS (35483-2277)<br>🕐 Mon–Sat: 9AM–9PM · Sun: 10AM–7PM</div>
+            </div>
+            <div class="showroom-item" style="border-bottom:none;padding-bottom:0">
+              <div class="showroom-tag">Email Us</div>
+              <div class="showroom-addr" style="margin-top:8px">
+                Sales: <a href="/cdn-cgi/l/email-protection#cbb8aaa7aeb8e6bbb9a4afbea8bf8bbfa3aeaea7a2bfaea8aab9b8e5a8a4a6" style="color:var(--gold)"><span class="__cf_email__" data-cfemail="fa899b969f89d78a88959e8f998eba8e929f9f96938e9f999b8889d4999597">[email&#160;protected]</span></a><br>
+                Marketing: <a href="/cdn-cgi/l/email-protection#8ae7ebf8e1effee3e4edcafee2efefe6e3feefe9ebf8f9a4e9e5e7" style="color:var(--gold)"><span class="__cf_email__" data-cfemail="8ee3effce5ebfae7e0e9cefae6ebebe2e7faebedeffcfda0ede1e3">[email&#160;protected]</span></a><br>
+                Feedback: <a href="/cdn-cgi/l/email-protection#fb988e888f94969e89d6989a899ebb8f939e9e97928f9e989a8988d5989496" style="color:var(--gold)"><span class="__cf_email__" data-cfemail="2b485e585f44464e5906484a594e6b5f434e4e47425f4e484a595805484446">[email&#160;protected]</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <div class="form-title">Send Us a Message</div>
+          <div class="form-sub">Your dedicated Elite advisor will respond within 2 hours.</div>
+          <div class="fg">
+            <div class="f-group"><label class="f-label">First Name</label><input class="f-input" placeholder="First name"></div>
+            <div class="f-group"><label class="f-label">Last Name</label><input class="f-input" placeholder="Last name"></div>
+            <div class="f-group"><label class="f-label">Email</label><input class="f-input" type="email" placeholder="your@email.com"></div>
+            <div class="f-group"><label class="f-label">Phone</label><input class="f-input" type="tel" placeholder="+971 50 000 0000"></div>
+          </div>
+          <div class="fg one" style="margin-bottom:14px"><div class="f-group"><label class="f-label">Subject</label><select class="f-select"><option>Sales Enquiry</option><option>Service Booking</option><option>Finance & Insurance</option><option>Vehicle Valuation</option><option>Corporate Fleet</option><option>General Enquiry</option></select></div></div>
+          <div class="fg one" style="margin-bottom:22px"><div class="f-group"><label class="f-label">Message</label><textarea class="f-textarea" placeholder="How can we assist you?"></textarea></div></div>
+          <div class="form-actions">
+            <button class="btn btn-dark" onclick="showConfirm()">SEND MESSAGE</button>
+            <button class="btn btn-outline">SCHEDULE A CALL</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="stats-bar">
+    <div class="stat-cell"><div class="stat-n" style="font-size:40px">2hrs</div><div class="stat-l">Avg. Response Time</div></div>
+    <div class="stat-cell"><div class="stat-n" style="font-size:40px">24/7</div><div class="stat-l">Roadside Assistance</div></div>
+    <div class="stat-cell"><div class="stat-n" style="font-size:40px">2</div><div class="stat-l">Dubai Showrooms</div></div>
+    <div class="stat-cell"><div class="stat-n" style="font-size:40px">UAE</div><div class="stat-l">Wide Delivery</div></div>
+  </div>
+</div>
+
+<!-- ════════════════════════════
+     CONFIRM PAGE
+════════════════════════════ -->
+<div class="page" id="page-confirm">
+  <div class="confirm-page">
+    <div class="confirm-icon">✦</div>
+    <div class="confirm-title">Confirmed</div>
+    <div class="confirm-ref">Reference #TEC-2026-<span id="conf-num">0000</span></div>
+    <p class="confirm-body">Your request has been received by The Elite Cars team. Your dedicated advisor will contact you within 24 hours to proceed with the next steps of your journey.</p>
+    <div class="confirm-steps">
+      <div class="cs-row"><div class="cs-num">1</div><div class="cs-text">Personal advisor assigned within 24 hours</div></div>
+      <div class="cs-row"><div class="cs-num">2</div><div class="cs-text">Documentation review & verification</div></div>
+      <div class="cs-row"><div class="cs-num">3</div><div class="cs-text">Vehicle or service confirmation</div></div>
+      <div class="cs-row"><div class="cs-num">4</div><div class="cs-text">White-glove delivery or appointment</div></div>
+    </div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center">
+      <button class="btn btn-dark" onclick="showPage('home')">BACK TO HOME</button>
+      <button class="btn btn-outline" onclick="showPage('stock')">BROWSE MORE</button>
+    </div>
+    <div style="margin-top:24px;font-size:13px;color:var(--stone)">📞 <strong style="color:var(--ink)">800-ELITE-CARS (35483-2277)</strong></div>
+  </div>
+</div>
+
+<!-- ════════════════════════════
+     FOOTER
+════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">THE <span>ELITE</span> CARS</div>
+        <p class="footer-about">A subsidiary of Elite Group Holding. Premier multi-brand luxury dealership headquartered in Dubai, UAE — with two iconic showrooms and a world-class service centre.</p>
+        <div class="footer-col-title">Newsletter</div>
+        <div class="newsletter-row">
+          <input class="newsletter-input" placeholder="Your email address">
+          <button class="newsletter-btn">SUBSCRIBE</button>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a onclick="showPage('home')">Home</a></li>
+          <li><a onclick="showPage('stock')">Current Stock</a></li>
+          <li><a onclick="showPage('stock')">Elite Approved Pre-Owned</a></li>
+          <li><a onclick="showPage('service')">Service Centre</a></li>
+          <li><a onclick="showPage('finance')">Financial Services</a></li>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Our Brands</div>
+        <ul class="footer-links">
+          <li><a>Aston Martin</a></li><li><a>Bentley</a></li><li><a>Ferrari</a></li>
+          <li><a>Lamborghini</a></li><li><a>Rolls-Royce</a></li><li><a>Porsche</a></li>
+          <li><a>Mercedes-Benz</a></li><li><a>Maserati</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-contact-item">📞 <a href="tel:800354832277">800-ELITE-CARS</a></div>
+        <div class="footer-contact-item">📧 <a href="/cdn-cgi/l/email-protection#4231232e27316f32302d2637213602362a27272e2b3627212330316c212d2f">sales-product@<br>theelitecars.com</a></div>
+        <div class="footer-contact-item">📍 723 Sheikh Zayed Road,<br>Dubai, UAE</div>
+        <div style="margin-top:20px">
+          <div class="footer-col-title">Follow Us</div>
+          <div class="socials">
+            <div class="social-btn">f</div><div class="social-btn">in</div>
+            <div class="social-btn">𝕏</div><div class="social-btn">▶</div>
+            <div class="social-btn">li</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 The Elite Cars LLC · All Rights Reserved · Disclaimer: Not affiliated with any manufacturer.</div>
+      <div style="display:flex;gap:20px">
+        <a style="font-size:11px;color:rgba(255,255,255,.25);cursor:pointer">Terms & Conditions</a>
+        <a style="font-size:11px;color:rgba(255,255,255,.25);cursor:pointer">Privacy Policy</a>
+        <a style="font-size:11px;color:rgba(255,255,255,.25);cursor:pointer">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ORDER MODAL -->
+<div class="modal-overlay" id="order-modal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="modal-header-title">Vehicle Enquiry & Reservation</div>
+      <button class="modal-close-btn" onclick="closeOrderModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="v-selected-row">
+        <img class="vs-img" id="modal-img" src="" alt="">
+        <div>
+          <div class="vs-name" id="modal-name">Ferrari 488 Pista</div>
+          <div class="vs-price" id="modal-price">AED 1,150,000</div>
+        </div>
+      </div>
+      <div class="fg" style="margin-bottom:14px">
+        <div class="f-group"><label class="f-label">First Name</label><input class="f-input" placeholder="First name"></div>
+        <div class="f-group"><label class="f-label">Last Name</label><input class="f-input" placeholder="Last name"></div>
+        <div class="f-group"><label class="f-label">Email</label><input class="f-input" type="email" placeholder="your@email.com"></div>
+        <div class="f-group"><label class="f-label">Phone</label><input class="f-input" type="tel" placeholder="+971 50 000 0000"></div>
+        <div class="f-group"><label class="f-label">Preferred Colour</label><select class="f-select"><option>As Listed</option><option>Black</option><option>White</option><option>Red</option><option>Custom / Bespoke</option></select></div>
+        <div class="f-group"><label class="f-label">Payment Method</label><select class="f-select"><option>Cash / Bank Transfer</option><option>Finance</option><option>Lease</option></select></div>
+        <div class="f-group"><label class="f-label">Delivery Emirate</label><select class="f-select"><option>Dubai</option><option>Abu Dhabi</option><option>Sharjah</option><option>RAK</option><option>International</option></select></div>
+        <div class="f-group"><label class="f-label">Enquiry Type</label><select class="f-select"><option>Purchase Enquiry</option><option>Test Drive</option><option>Price Quote</option><option>General Info</option></select></div>
+      </div>
+      <div class="fg one" style="margin-bottom:18px"><div class="f-group"><label class="f-label">Notes</label><textarea class="f-textarea" placeholder="Any specific requirements..."></textarea></div></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-gold" style="flex:1;justify-content:center" onclick="closeOrderModal();showConfirm()">SUBMIT ENQUIRY</button>
+        <button class="btn btn-outline" onclick="closeOrderModal()">CANCEL</button>
+      </div>
+      <p style="font-size:11px;color:var(--stone);margin-top:12px;text-align:center">Advisor will contact you within 24 hours · 📞 800-ELITE-CARS</p>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
